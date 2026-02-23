@@ -1,0 +1,33 @@
+{
+  "name": "naukri-automation-framework",
+  "version": "1.0.0",
+  "description": "Production-ready Playwright automation framework for Naukri.com using TypeScript and POM",
+  "author": "QA Automation Tester (3.1 years experience)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:search": "playwright test tests/job-search.spec.ts",
+    "test:apply": "playwright test tests/job-apply.spec.ts",
+    "test:profile": "playwright test tests/profile.spec.ts",
+    "test:e2e": "playwright test tests/e2e.spec.ts",
+    "report": "playwright show-report",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "e2e-testing",
+    "page-object-model",
+    "naukri"
+  ]
+}
